@@ -8,33 +8,29 @@ assignees:
 sites:
   - name: Waspito Platform
     url: https://www.waspito.com
-  - name: Waspito Insurance
-    url: https://insurance.waspito.com
-  - name: Waspito Lab
-    url: https://lab.waspito.com
-  - name: Waspito Pharmacy
-    url: https://pharmacy.waspito.com
+  - name: Provider Portal
+    url: https://provider.waspito.com
+  - name: Business Suite
+    url: https://business.waspito.com
  
 status-website:
   favicon: https://www.waspito.com/favicon.ico
-  faviconSvg: https://insurance.waspito.com/images/logo.svg
+  faviconSvg: https://app.waspito.com/images/logo.svg
   cname: status.waspito.com
-  logoUrl: https://insurance.waspito.com/images/logo.png
+  logoUrl: https://app.waspito.com/images/logo.png
   name: Waspito Status
-  introTitle: "**Waspito** is a telehealth app. We pull the whole healthcare ecosystem into one platform with objective to make basic healthcare more accessible and affordable."
-  introMessage: We are the platform that engages Africa into the conversation and action to drive affordable and accessible quality healthcare across the continent.
+  introTitle: "**Waspito** Health without a step."
+  introMessage: Waspito is an African digital healthcare platform connecting patients, healthcare providers, and payers for care financing, and orchestration across Africa.
 
   navbar:
     - title: Status
       href: /
     - title: Waspito Platform
       href: https://www.waspito.com
-    - title: Waspito Insurance
-      href: https://insurance.waspito.com
-    - title: Waspito Lab
-      href: https://lab.waspito.com
-    - title: Waspito Pharmacy
-      href: https://pharmacy.waspito.com
+    - title: Provider Platform
+      href: https://provider.waspito.com
+    - title: Business Suite
+      href: https://business.waspito.com
 
 i18n:
   footer: This page is [open source]($REPO), powered by [Upptime](https://upptime.js.org)
